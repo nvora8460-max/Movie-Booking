@@ -1,0 +1,51 @@
+
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Vite cache
+.vite/
+
+# Testing and coverage
+coverage/
+.nyc_output/
+
+# Cache and temporary files
+.cache/
+.tmp/
+temp/
+.eslintcache
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Debug files
+*.stackdump
+
+# Backup files
+*.bak
+*.tmp
+*.orig
